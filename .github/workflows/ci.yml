@@ -46,7 +46,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       # 워크플로 정적 검사 — 식 타입·needs 그래프·스크립트 인젝션 (GitHub Actions 노트 01·05)
-      - uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2.2.0
+      - uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2.3.0
       # 의존성 취약점·비밀 정보 — 수정 가능한 CRITICAL/HIGH 가 있으면 실패 (보안 노트 05)
       - name: trivy — 취약점·시크릿 (실패 조건)
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
